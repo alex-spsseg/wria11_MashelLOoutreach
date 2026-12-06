@@ -6,5 +6,6 @@
   "lng": -122.27192777777778,
   "heading": 332.9730831973899,
   "alt_checked": true,
-  "alt": 233.29
+  "alt": 233.29,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11_MashelLOoutreach/tiles/img_5470/"
 }

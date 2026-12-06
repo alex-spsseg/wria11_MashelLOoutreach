@@ -92,5 +92,6 @@
   "overlays": [],
   "alt_checked": true,
   "alt": 222.94,
-  "heading_confirmed": true
+  "heading_confirmed": true,
+  "assets_base": "https://pub-f83252282dea4a2a827efeea248a20ba.r2.dev/wria11_MashelLOoutreach/tiles/img_20261023_112752_00_140/"
 }
