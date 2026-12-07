@@ -9,7 +9,7 @@
       "width": 3,
       "max_dist": 1000,
       "z_offset": 0,
-      "default_on": true,
+      "default_on": false,
       "map_link": "Pierce County Parcels",
       "labels": false
     }
