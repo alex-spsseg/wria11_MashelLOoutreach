@@ -1,0 +1,22 @@
+{
+  "camera_height": 1.7,
+  "overlays": [
+    {
+      "label": "Parcels",
+      "url": "overlays/parcels.geojson",
+      "color": "#ffcc00",
+      "fill": 0.25,
+      "width": 3,
+      "max_dist": 1000,
+      "z_offset": 0,
+      "default_on": true,
+      "map_link": "Pierce County Parcels",
+      "labels": false
+    }
+  ],
+  "ground_camera": {
+    "on": true,
+    "h": 3.0,
+    "max": 50.0
+  }
+}
