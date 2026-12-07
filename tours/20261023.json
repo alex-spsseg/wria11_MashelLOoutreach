@@ -139,9 +139,17 @@
       "label": "Pierce County Parcels",
       "url": "https://services2.arcgis.com/1UvBaQ5y1ubjUPmd/arcgis/rest/services/Tax_Parcels/FeatureServer/0",
       "opacity": 1.0,
-      "default_on": true,
+      "default_on": false,
       "type": "feature",
       "popup": true
+    },
+    {
+      "label": "Terrain Hillshade (PierceCo 2026 LiDAR)",
+      "url": "https://pub-353f11c65ad24593965c8c21cad10455.r2.dev/rasters/hillshade_mashello_merged/{z}/{x}/{y}.webp",
+      "opacity": 1.0,
+      "default_on": false,
+      "type": "tile",
+      "max_zoom": 20
     }
   ],
   "forward_label": "",

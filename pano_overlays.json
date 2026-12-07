@@ -10,13 +10,23 @@
       "max_dist": 1000,
       "z_offset": 0,
       "default_on": false,
-      "map_link": "Pierce County Parcels",
-      "labels": false
+      "ground_max": 100.0,
+      "labels": false,
+      "map_link": "Pierce County Parcels"
     }
   ],
   "ground_camera": {
     "on": true,
     "h": 3.0,
-    "max": 50.0
+    "terrain": {
+      "label": "mashelLO_merged",
+      "url": "https://pub-353f11c65ad24593965c8c21cad10455.r2.dev/rasters/terrain_mashello_merged/{z}/{x}/{y}.png",
+      "zoom": 17,
+      "offset": -100.0,
+      "step": 0.05
+    },
+    "max": 50.0,
+    "fine": true,
+    "own": true
   }
 }
